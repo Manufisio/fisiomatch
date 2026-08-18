@@ -4,28 +4,29 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data: https://fisiomatch.com; font-src https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; form-action https://tally.so; upgrade-insecure-requests">
-<title>Fisiomatch · Encuentra el sitio donde de verdad encajas</title>
-<meta name="description" content="Ayudamos a fisioterapeutas y centros a encontrarse. Cuentas qué buscas, cruzamos los perfiles y te avisamos cuando aparece una coincidencia real. Sin registros.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data: https://fisiomatch.com; font-src https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self'; connect-src 'self'; form-action https://tally.so; upgrade-insecure-requests">
+<title>Fisiomatch · Empleo en fisioterapia y talento para clínicas</title>
+<meta name="description" content="Conectamos fisioterapeutas que buscan empleo y clínicas que necesitan talento en España. Sin crear cuentas: te avisamos cuando existe una coincidencia real.">
 <link rel="canonical" href="https://fisiomatch.com/">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fisiomatch.com/">
-<meta property="og:title" content="Fisiomatch · Encuentra el sitio donde de verdad encajas">
-<meta property="og:description" content="Conectamos fisioterapeutas y centros en España. Tú cuentas qué buscas, nosotros cruzamos los perfiles y te avisamos cuando aparece una coincidencia real.">
+<meta property="og:title" content="Fisiomatch · Empleo en fisioterapia y talento para clínicas">
+<meta property="og:description" content="Conectamos fisioterapeutas que buscan empleo y clínicas que necesitan talento en España. Te avisamos cuando existe una coincidencia real.">
 <meta property="og:image" content="https://fisiomatch.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Fisiomatch">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Fisiomatch · Encuentra el sitio donde de verdad encajas">
-<meta name="twitter:description" content="Conectamos fisioterapeutas y centros en España. Te avisamos cuando aparece una coincidencia real.">
+<meta name="twitter:title" content="Fisiomatch · Empleo en fisioterapia y talento para clínicas">
+<meta name="twitter:description" content="Conectamos fisioterapeutas que buscan empleo y clínicas que necesitan talento en España.">
 <meta name="twitter:image" content="https://fisiomatch.com/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<script src="/site.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -35,8 +36,8 @@
       "@id": "https://fisiomatch.com/#organization",
       "name": "Fisiomatch",
       "url": "https://fisiomatch.com/",
-      "logo": "https://fisiomatch.com/apple-touch-icon.png",
-      "description": "Fisiomatch conecta fisioterapeutas y centros en España cuando hay una coincidencia real de perfil, zona, condiciones y expectativas."
+      "logo": "https://fisiomatch.com/fisiomatch-logo.png",
+      "description": "Fisiomatch conecta fisioterapeutas que buscan empleo y clínicas que necesitan talento en España cuando existe una coincidencia real de perfil, zona y condiciones."
     },
     {
       "@type": "WebSite",
@@ -52,8 +53,8 @@
       "@type": "WebPage",
       "@id": "https://fisiomatch.com/#webpage",
       "url": "https://fisiomatch.com/",
-      "name": "Fisiomatch · Encuentra el sitio donde de verdad encajas",
-      "description": "Ayudamos a fisioterapeutas y centros a encontrarse. Cuentas qué buscas, cruzamos los perfiles y te avisamos cuando aparece una coincidencia real.",
+      "name": "Fisiomatch · Empleo en fisioterapia y talento para clínicas",
+      "description": "Conectamos fisioterapeutas que buscan empleo y clínicas que necesitan talento en España. Te avisamos cuando existe una coincidencia real.",
       "isPartOf": {
         "@id": "https://fisiomatch.com/#website"
       },
@@ -79,13 +80,28 @@
   body{font-family:'Inter',-apple-system,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
   a{text-decoration:none;color:inherit}
+  section[id]{scroll-margin-top:68px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
   /* HEADER */
   header{position:sticky;top:0;z-index:100;background:rgba(253,252,247,0.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
-  .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:20px;letter-spacing:-0.4px}
+  .nav{display:flex;align-items:center;height:68px;gap:28px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;letter-spacing:0;flex:0 0 auto}
+  .brand svg{display:block}
+  .nav-links{display:flex;align-items:center;gap:26px;margin-left:auto}
+  .nav-links a{font-size:13.5px;font-weight:600;color:var(--slate);transition:color .15s}
+  .nav-links a:hover{color:var(--teal)}
   .nav-cta{background:var(--ink);color:var(--cream);padding:9px 18px;border-radius:var(--r-sm);font-size:14px;font-weight:600;transition:transform .15s,background .15s}
   .nav-cta:hover{background:#1a323d;transform:translateY(-1px)}
+  .mobile-menu{display:none;position:relative}
+  .mobile-menu summary{width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer;list-style:none}
+  .mobile-menu summary::-webkit-details-marker{display:none}
+  .menu-icon,.menu-icon::before,.menu-icon::after{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;content:"";position:relative}
+  .menu-icon::before{position:absolute;top:-6px}
+  .menu-icon::after{position:absolute;top:6px}
+  .mobile-panel{position:absolute;right:0;top:48px;width:220px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow-lg);padding:8px;display:grid}
+  .mobile-panel a{padding:11px 12px;border-radius:6px;font-size:14px;font-weight:600;color:var(--ink)}
+  .mobile-panel a:hover{background:rgba(14,124,123,.07);color:var(--teal)}
 
   /* HERO */
   .hero{padding:60px 0 50px}
@@ -93,7 +109,7 @@
   .badge{display:inline-flex;align-items:center;gap:7px;background:rgba(14,124,123,0.09);color:var(--teal);font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px;margin-bottom:22px}
   .badge .dot{width:7px;height:7px;border-radius:50%;background:var(--teal-light);animation:pulse 2.2s infinite}
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
-  h1{font-size:clamp(32px,4.6vw,52px);font-weight:700;line-height:1.08;letter-spacing:-1.4px;margin-bottom:20px}
+  h1{font-size:clamp(32px,4.6vw,52px);font-weight:700;line-height:1.08;letter-spacing:0;margin-bottom:20px}
   h1 .accent{color:var(--teal)}
   .hero p.lead{font-size:18px;color:var(--slate);max-width:480px;margin-bottom:30px}
   .hero-ctas{display:flex;gap:13px;flex-wrap:wrap;align-items:center}
@@ -109,12 +125,12 @@
   .lane-bottom{bottom:24px;animation:slideR 34s linear infinite}
   @keyframes slideL{from{transform:translateX(0)}to{transform:translateX(-50%)}}
   @keyframes slideR{from{transform:translateX(-50%)}to{transform:translateX(0)}}
-  .lane-label{position:absolute;z-index:9;font-size:11px;font-weight:600;letter-spacing:0.5px;text-transform:uppercase;color:var(--slate);background:var(--cream);padding:2px 8px;border-radius:6px}
+  .lane-label{position:absolute;z-index:9;font-size:11px;font-weight:600;letter-spacing:0;text-transform:uppercase;color:var(--slate);background:var(--cream);padding:2px 8px;border-radius:6px}
   .ll-top{top:2px;left:4px}
   .ll-bottom{bottom:2px;left:4px}
   .mini{flex:0 0 auto;width:138px;background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:10px;box-shadow:var(--shadow);opacity:.55}
   .mini .ph{width:100%;height:78px;border-radius:9px;margin-bottom:8px;background-size:cover;background-position:center;background-color:#e8e8e3}
-	  .mini .card-name{font-size:12.5px;font-weight:600;margin-bottom:1px;letter-spacing:-0.2px}
+  .mini .card-name{font-size:12.5px;font-weight:600;margin-bottom:1px;letter-spacing:0}
   .mini span{font-size:11px;color:var(--slate);display:block;line-height:1.35}
 
   .match-overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:0;z-index:10;pointer-events:none}
@@ -125,7 +141,7 @@
   .big.centro{transform:rotate(3.5deg);margin-left:16px;z-index:11}
   .big .photo{width:100%;height:130px;background-size:cover;background-position:center top;background-color:#e8e8e3}
   .big .body{padding:13px 15px 0}
-	  .big .card-name{font-size:15px;font-weight:600;letter-spacing:-0.3px;margin-bottom:2px}
+  .big .card-name{font-size:15px;font-weight:600;letter-spacing:0;margin-bottom:2px}
   .big .role{font-size:12.5px;color:var(--slate);margin-bottom:9px}
   .big .row{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink);margin-bottom:4px}
   .big .row svg{flex:0 0 auto;opacity:.55}
@@ -138,23 +154,26 @@
 
   /* SECCIONES */
   section.block{padding:74px 0}
-  .eyebrow{text-align:center;font-size:13px;font-weight:600;letter-spacing:0.8px;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
-  h2{text-align:center;font-size:clamp(26px,3.4vw,36px);font-weight:700;letter-spacing:-1px;margin-bottom:14px}
-  .section-sub{text-align:center;font-size:17px;color:var(--slate);max-width:580px;margin:0 auto 46px}
+  .eyebrow{text-align:center;font-size:13px;font-weight:600;letter-spacing:0;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+  h2{text-align:center;font-size:clamp(26px,3.4vw,36px);font-weight:700;letter-spacing:0;line-height:1.2;margin-bottom:14px}
+  .section-sub{text-align:center;font-size:17px;color:var(--slate);max-width:680px;margin:0 auto 46px}
+  .section-action{text-align:center;margin-top:30px}
 
   /* ORIGEN */
   .origin{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .origin-inner{max-width:780px;margin:0 auto;text-align:center}
-  .origin-inner .eyebrow{margin-bottom:18px}
-  .origin-lead{font-size:clamp(22px,2.8vw,30px);font-weight:700;letter-spacing:-0.8px;line-height:1.3;margin-bottom:28px;color:var(--ink)}
+  .origin-inner{max-width:920px;margin:0 auto;text-align:center}
+  .origin-lead{font-size:19px;line-height:1.55;margin:0 auto 34px;color:var(--slate);max-width:740px}
   .origin-lead .hl{color:var(--teal)}
-  .origin-body{font-size:17px;color:var(--slate);max-width:660px;margin:0 auto 18px}
-  .origin-body strong{color:var(--ink);font-weight:600}
+  .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;text-align:left;margin-top:38px}
+  .principle{border-top:3px solid var(--teal);padding-top:18px}
+  .principle:nth-child(2){border-color:var(--coral)}
+  .principle h3{font-size:17px;line-height:1.35;letter-spacing:0;margin-bottom:8px}
+  .principle p{font-size:14.5px;color:var(--slate)}
   .origin-solution{display:inline-flex;align-items:center;gap:10px;margin-top:14px;background:rgba(14,124,123,0.07);border:1px solid rgba(14,124,123,0.18);padding:14px 22px;border-radius:var(--r-md);font-size:16px;font-weight:600;color:var(--ink)}
 
   /* CLAIM EXPERIENCIA */
   .claim{background:var(--teal);color:var(--cream);text-align:center;padding:54px 0}
-  .claim .q{font-size:clamp(20px,2.6vw,27px);font-weight:600;letter-spacing:-0.5px;line-height:1.4;max-width:760px;margin:0 auto}
+  .claim .q{font-size:clamp(20px,2.6vw,27px);font-weight:600;letter-spacing:0;line-height:1.4;max-width:820px;margin:0 auto}
   .claim .q .u{color:#fff;border-bottom:2px solid rgba(253,252,247,0.45)}
 
   /* PASOS */
@@ -163,7 +182,7 @@
   .step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
   .step .ic{width:52px;height:52px;border-radius:14px;background:rgba(14,124,123,0.09);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
   .step .n{font-size:13px;font-weight:700;color:var(--coral);margin-bottom:6px}
-	  .step h3{font-size:18px;font-weight:600;letter-spacing:-0.3px;margin-bottom:8px}
+  .step h3{font-size:18px;font-weight:600;letter-spacing:0;line-height:1.35;margin-bottom:8px}
   .step p{font-size:15px;color:var(--slate)}
   .steps-note{text-align:center;margin-top:26px;font-size:15px;color:var(--slate)}
   .steps-note b{color:var(--teal);font-weight:600}
@@ -177,7 +196,7 @@
   .aud-card .tagtop{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;padding:6px 13px;border-radius:999px;margin-bottom:16px}
   .aud-card.fisio .tagtop{background:var(--teal);color:#fff}
   .aud-card.centro .tagtop{background:var(--coral);color:#fff}
-  .aud-card h3{font-size:22px;font-weight:700;letter-spacing:-0.5px;margin-bottom:12px}
+  .aud-card h3{font-size:22px;font-weight:700;letter-spacing:0;line-height:1.3;margin-bottom:12px}
   .aud-card p{color:var(--slate);font-size:15px;margin-bottom:18px}
   .aud-card ul{list-style:none;margin-bottom:24px}
   .aud-card li{display:flex;align-items:flex-start;gap:10px;font-size:14.5px;color:var(--ink);margin-bottom:10px}
@@ -194,10 +213,10 @@
   .final .btn-primary{font-size:16px;padding:16px 36px}
 
   /* FOOTER */
-	  footer{background:var(--ink);color:rgba(253,252,247,0.6);padding:30px 0;border-top:1px solid rgba(253,252,247,0.12);font-size:13px}
-	  .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-	  .foot .note{max-width:560px;line-height:1.5;font-size:12px;opacity:.75}
-	  .foot a{color:var(--cream);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+  footer{background:var(--ink);color:rgba(253,252,247,0.6);padding:30px 0;border-top:1px solid rgba(253,252,247,0.12);font-size:13px}
+  .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+  .foot .note{max-width:620px;line-height:1.5;font-size:12px;opacity:.75}
+  .foot a{color:var(--cream);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 
   .rv{opacity:0;transform:translateY(16px);animation:rvin .7s ease forwards}
   @keyframes rvin{to{opacity:1;transform:none}}
@@ -206,11 +225,19 @@
   @media(max-width:880px){
     .hero-grid{grid-template-columns:1fr;gap:26px}
     .stage{height:430px;max-width:440px;margin:0 auto;width:100%}
-    .aud-grid,.steps{grid-template-columns:1fr}
+    .aud-grid,.steps,.principles{grid-template-columns:1fr}
     .steps{gap:16px}
-    .nav-cta{display:none}
+    .principles{gap:20px}
+    .nav{gap:10px}
+    .nav-links{display:none}
+    .nav-cta{margin-left:auto}
+    .mobile-menu{display:block}
   }
   @media(max-width:480px){
+    .wrap{padding-left:18px;padding-right:18px}
+    .brand{font-size:18px;gap:8px}
+    .brand svg{width:28px;height:28px}
+    .nav-cta{padding:8px 12px;font-size:13px}
     .big{width:150px}.mini{width:120px}
     .big .photo{height:104px}
     .big.centro{margin-left:8px}
@@ -218,38 +245,54 @@
     .burst .inner{width:33px;height:33px}
     .chip{font-size:11px;padding:5px 12px;top:26px}
     .big .body{padding:11px 12px 0}
-	    .big .card-name{font-size:14px}
+    .big .card-name{font-size:14px}
     .big .role{font-size:11.5px}
+    .aud-card{padding:30px 24px}
   }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv,.lane-top,.lane-bottom,.badge .dot,.burst,.chip{animation:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
   <g id="fmsym">
-    <path d="M 47 18 A 32 32 0 0 0 47 82 Z" fill="#0E7C7B"/>
-    <path d="M 53 18 A 32 32 0 0 1 53 82 Z" fill="#E76F51"/>
-    <circle cx="50" cy="50" r="6.5" fill="#FDFCF7"/>
+    <path d="M50 8a42 42 0 0 0 0 84z" fill="#0E7C7B"/>
+    <path d="M50 8a42 42 0 0 1 0 84z" fill="#E76F51"/>
+    <circle cx="50" cy="50" r="22" fill="#FDFCF7"/>
+    <path d="M38 50l9 9 16-19" fill="none" stroke="#264653" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </defs></svg>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#"><svg viewBox="0 0 100 100" width="30" height="30"><use href="#fmsym"/></svg>Fisiomatch</a>
-    <a class="nav-cta" href="#registro">Empezar</a>
+    <a class="brand" href="#inicio" aria-label="Fisiomatch, volver al inicio"><svg viewBox="0 0 100 100" width="32" height="32" aria-hidden="true"><use href="#fmsym"/></svg>Fisiomatch</a>
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#que-es-fisiomatch">Qué es Fisiomatch</a>
+      <a href="#a-quien-ayudamos">A quién ayudamos</a>
+    </nav>
+    <a class="nav-cta" href="#a-quien-ayudamos">Empezar</a>
+    <details class="mobile-menu">
+      <summary aria-label="Abrir menú" title="Menú"><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Menú</span></summary>
+      <nav class="mobile-panel" aria-label="Navegación móvil">
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#que-es-fisiomatch">Qué es Fisiomatch</a>
+        <a href="#a-quien-ayudamos">A quién ayudamos</a>
+      </nav>
+    </details>
   </div>
 </header>
 
 <!-- HERO -->
-<section class="hero">
+<section class="hero" id="inicio">
   <div class="wrap hero-grid">
     <div>
-      <div class="badge rv d1"><span class="dot"></span>Fisioterapeutas y centros</div>
-      <h1 class="rv d2">Encuentra el sitio donde <span class="accent">de verdad encajas</span></h1>
-	      <p class="lead rv d3">Ayudamos a fisioterapeutas y centros a encontrarse. Tú cuentas qué buscas, nosotros cruzamos los perfiles y te avisamos cuando aparece una coincidencia real: empleo en fisioterapia, equipo y condiciones que encajan. Sin trampas.</p>
+      <div class="badge rv d1"><span class="dot"></span>Fisioterapeutas y centros en España</div>
+      <h1 class="rv d2">Empleo en fisioterapia y <span class="accent">talento para tu clínica</span></h1>
+      <p class="lead rv d3">Conectamos fisioterapeutas que buscan un trabajo con buenas condiciones y centros que necesitan a la persona adecuada. Tú nos cuentas qué buscas y te avisamos cuando existe una coincidencia real.</p>
       <div class="hero-ctas rv d4">
-        <a class="btn-primary" href="#registro">Quiero empezar</a>
-        <a class="btn-ghost" href="#como">Ver cómo funciona →</a>
+        <a class="btn-primary" href="#a-quien-ayudamos">Quiero empezar</a>
+        <a class="btn-ghost" href="#como-funciona">Ver cómo funciona →</a>
       </div>
     </div>
 
@@ -318,79 +361,93 @@
   </div>
 </section>
 
-<!-- DE DÓNDE VIENE -->
-<section class="origin block" id="origen">
+<!-- CÓMO FUNCIONA -->
+<section class="block" id="como-funciona">
+  <div class="wrap">
+    <div class="eyebrow">Cómo funciona</div>
+    <h2>¿Cómo funciona Fisiomatch? Tu match en 3 pasos</h2>
+    <p class="section-sub"><strong>Sin crear una cuenta:</strong> completas un formulario con lo que buscas y nosotros hacemos el resto. No hay contraseñas ni un portal que tengas que revisar cada día.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div>
+        <div class="n">PASO 1</div><h3>Cuéntanos qué buscas, sin crear una cuenta</h3>
+        <p>Rellenas un formulario con tu perfil, especialidad, zona y las condiciones que son importantes para ti.</p>
+      </div>
+      <div class="step">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8"><path d="M16 3h5v5M21 3l-7 7M8 21H3v-5M3 21l7-7"/></svg></div>
+        <div class="n">PASO 2</div><h3>Cruzamos perfiles por especialidad, zona y condiciones</h3>
+        <p>Analizamos lo que necesita cada parte para buscar un encaje profesional que tenga sentido para ambas.</p>
+      </div>
+      <div class="step">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9zM13.7 21a2 2 0 01-3.4 0"/></svg></div>
+        <div class="n">PASO 3</div><h3>Te avisamos cuando existe una coincidencia real</h3>
+        <p>Solo contactamos contigo cuando aparece una oportunidad o un perfil que cumple lo que de verdad buscas.</p>
+      </div>
+    </div>
+    <p class="steps-note"><b>No es un algoritmo genérico.</b> Hay personas del sector revisando lo que necesitan los centros y lo que quieren los fisioterapeutas.</p>
+    <div class="section-action"><a class="btn-primary" href="#a-quien-ayudamos">Quiero empezar</a></div>
+  </div>
+</section>
+
+<!-- QUÉ ES FISIOMATCH -->
+<section class="origin block" id="que-es-fisiomatch">
   <div class="wrap origin-inner">
-    <div class="eyebrow">De dónde viene</div>
-    <p class="origin-lead">Llevamos años ayudándonos entre colegas a encontrar <span class="hl">el sitio correcto</span> y a la persona correcta.</p>
-    <p class="origin-body">He dedicado innumerables horas, durante muchos años, a ser nexo de unión entre centros que buscan fisios y fisios que buscan trabajo.</p>
-    <p class="origin-body">Esa misma experiencia la tienen <strong>muchos compañeros de profesión</strong>: hacer de puente, mover un contacto, recomendar a alguien que encaja. Y seguramente <strong>tú también te has visto en esa situación</strong> alguna vez, de un lado o del otro.</p>
-    <p class="origin-body">Fisiomatch nace de ahí: de ordenar y hacer bien algo que ya hacíamos de forma natural, para poder ayudar mejor y a más gente.</p>
-    <div class="origin-solution"><svg viewBox="0 0 100 100" width="24" height="24"><use href="#fmsym"/></svg>Por eso existe Fisiomatch.</div>
+    <div class="eyebrow">Qué es Fisiomatch</div>
+    <h2>Una red profesional creada desde dentro de la fisioterapia</h2>
+    <p class="origin-lead">Llevamos años ayudándonos entre colegas a encontrar <span class="hl">el sitio correcto</span> y a la persona adecuada. Fisiomatch nace para ordenar y ampliar esa forma natural de conectar a fisioterapeutas y centros.</p>
+    <div class="principles">
+      <div class="principle">
+        <h3>Una red que ya existía</h3>
+        <p>Durante años hemos hecho de puente, movido contactos y recomendado a profesionales de confianza cuando un centro necesitaba incorporar a alguien.</p>
+      </div>
+      <div class="principle">
+        <h3>Criterio humano, no ruido</h3>
+        <p>No enviamos perfiles al azar. Revisamos especialidad, ubicación, condiciones y expectativas antes de proponer una coincidencia.</p>
+      </div>
+      <div class="principle">
+        <h3>Entendemos las dos partes</h3>
+        <p>Conocemos lo que buscan los centros y lo que preocupa a los profesionales porque Fisiomatch está construido desde el propio sector.</p>
+      </div>
+    </div>
+    <div class="origin-solution"><svg viewBox="0 0 100 100" width="24" height="24" aria-hidden="true"><use href="#fmsym"/></svg>De esa experiencia nace Fisiomatch.</div>
   </div>
 </section>
 
 <!-- CLAIM EXPERIENCIA -->
 <section class="claim">
   <div class="wrap">
-    <p class="q">No es un algoritmo genérico. Fisiomatch está construido <span class="u">desde dentro del sector</span>, sabiendo qué buscan de verdad los centros y qué quieren los fisioterapeutas.</p>
-  </div>
-</section>
-
-<!-- CÓMO FUNCIONA -->
-<section class="block" id="como">
-  <div class="wrap">
-    <div class="eyebrow">Cómo funciona</div>
-    <h2>Tres pasos, sin complicaciones</h2>
-    <p class="section-sub"><strong>Sin registros:</strong> no hay que crear cuentas ni recordar contraseñas. Solo cuentas qué buscas y nosotros hacemos el resto.</p>
-    <div class="steps">
-      <div class="step">
-        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div>
-	        <div class="n">PASO 1</div><h3>Cuéntanos qué buscas</h3>
-	        <p>Rellenas un formulario con tu perfil y tus preferencias. Le dedicas el tiempo que quieras.</p>
-      </div>
-      <div class="step">
-        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8"><path d="M16 3h5v5M21 3l-7 7M8 21H3v-5M3 21l7-7"/></svg></div>
-	        <div class="n">PASO 2</div><h3>Cruzamos los perfiles</h3>
-	        <p>Buscamos coincidencias reales por zona, especialidad, condiciones y todo lo que de verdad importa.</p>
-      </div>
-      <div class="step">
-        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9zM13.7 21a2 2 0 01-3.4 0"/></svg></div>
-	        <div class="n">PASO 3</div><h3>Te avisamos</h3>
-	        <p>Solo cuando aparece un encaje que merece la pena. Nada de spam ni de ofertas que no van contigo.</p>
-      </div>
-    </div>
+    <p class="q">Aquí no dejas tu encaje en manos de un algoritmo genérico. Hay personas <span class="u">que conocen la fisioterapia</span> detrás de cada coincidencia.</p>
   </div>
 </section>
 
 <!-- DOS PÚBLICOS -->
-<section class="audience block" id="registro">
+<section class="audience block" id="a-quien-ayudamos">
   <div class="wrap">
     <div class="eyebrow">A quién ayudamos</div>
-    <h2>Estés donde estés, te echamos una mano</h2>
-	    <p class="section-sub">Ayudamos por igual a quien busca dónde seguir creciendo y a quien busca a la persona adecuada para su equipo, sin convertirlo en un portal frío de ofertas de empleo de fisioterapia.</p>
+    <h2>Conectamos talento y centros de fisioterapia</h2>
+    <p class="section-sub">Ayudamos tanto a quien busca un trabajo donde seguir creciendo como a quien necesita encontrar a la persona adecuada para su equipo.</p>
     <div class="aud-grid">
       <div class="aud-card fisio">
         <div class="tagtop"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M6 21v-2a6 6 0 0112 0v2"/></svg>Soy fisioterapeuta</div>
-        <h3>Encuentra el sitio que encaja contigo</h3>
-	        <p>Cuéntanos qué tipo de trabajo de fisioterapeuta buscas, dónde y en qué condiciones. Te avisamos cuando un centro encaje con lo que quieres.</p>
+        <h3>Encuentra un trabajo de fisioterapeuta que encaje contigo</h3>
+        <p>Cuéntanos qué empleo buscas, dónde, en qué especialidad y con qué condiciones. Te avisamos cuando un centro encaje con lo que quieres.</p>
         <ul>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Gratis, siempre</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Sin registros, sin contraseñas</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Gratis para fisioterapeutas</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Sin crear cuentas ni recordar contraseñas</li>
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Solo te escribimos si hay coincidencia real</li>
         </ul>
-        <a class="aud-btn" href="https://tally.so/r/Npdl2W">Soy fisioterapeuta →</a>
+        <a class="aud-btn" href="https://tally.so/r/Npdl2W" aria-label="Completar el formulario como fisioterapeuta">Soy fisioterapeuta →</a>
       </div>
       <div class="aud-card centro">
         <div class="tagtop"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h.01M9 13h.01M9 17h.01M15 9h.01M15 13h.01M15 17h.01"/></svg>Represento a un centro</div>
-        <h3>Encuentra al candidato que necesitas</h3>
-	        <p>Dinos qué perfil de fisioterapeuta buscáis, para qué oferta y con qué condiciones. Te avisamos cuando aparezca alguien que encaje de verdad.</p>
+        <h3>Encuentra al fisioterapeuta que necesita tu centro</h3>
+        <p>Dinos qué perfil buscáis, para qué puesto y con qué condiciones. Te avisamos cuando aparezca una persona que encaje de verdad.</p>
         <ul>
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E76F51" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Candidatos filtrados por lo que de verdad pedís</li>
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E76F51" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Sin avalanchas de CVs que no encajan</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E76F51" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Gente del sector detrás, no un algoritmo frío</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E76F51" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Personas del sector detrás de cada selección</li>
         </ul>
-        <a class="aud-btn" href="https://tally.so/r/Npdl2W">Represento a un centro →</a>
+        <a class="aud-btn" href="https://tally.so/r/Npdl2W" aria-label="Completar el formulario como centro de fisioterapia">Represento a un centro →</a>
       </div>
     </div>
   </div>
@@ -400,8 +457,8 @@
 <section class="final">
   <div class="wrap">
     <h2>¿Listo para encontrar tu encaje?</h2>
-    <p>Tanto si eres fisioterapeuta buscando el centro que encaja con tus expectativas, como si eres un centro buscando al mejor candidato para tus necesidades: cuéntanoslo y deja que crucemos los perfiles.</p>
-    <a class="btn-primary" href="#registro">Empezar ahora</a>
+    <p>Tanto si buscas empleo en fisioterapia como si necesitas incorporar talento a tu centro, cuéntanos qué necesitas. Nosotros buscaremos una coincidencia que tenga sentido para las dos partes.</p>
+    <a class="btn-primary" href="https://tally.so/r/Npdl2W">Empezar ahora</a>
   </div>
 </section>
 
