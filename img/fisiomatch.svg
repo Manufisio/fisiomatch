@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512">
+  <title>FisioMatch</title>
+  <path d="M50 8a42 42 0 0 0 0 84z" fill="#0E7C7B"/>
+  <path d="M50 8a42 42 0 0 1 0 84z" fill="#E76F51"/>
+  <circle cx="50" cy="50" r="22" fill="#FDFCF7"/>
+  <path d="M38 50l9 9 16-19" fill="none" stroke="#264653" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
