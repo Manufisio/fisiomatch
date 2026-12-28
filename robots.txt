@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fisiomatch.com/sitemap.xml
+Sitemap: https://www.fisiomatch.com/sitemap.xml

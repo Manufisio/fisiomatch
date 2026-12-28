@@ -4,28 +4,26 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data: https://fisiomatch.com; font-src https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self'; connect-src 'self'; form-action https://tally.so; upgrade-insecure-requests">
-<title>Fisiomatch · Empleo en fisioterapia y talento para clínicas</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data: https://www.fisiomatch.com; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; form-action https://tally.so; upgrade-insecure-requests">
+<title>FisioMatch · Empleo en fisioterapia y talento para clínicas</title>
 <meta name="description" content="Conectamos fisioterapeutas que buscan empleo y clínicas que necesitan talento en España. Sin crear cuentas: te avisamos cuando existe una coincidencia real.">
-<link rel="canonical" href="https://fisiomatch.com/">
+<link rel="canonical" href="https://www.fisiomatch.com/">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://fisiomatch.com/">
-<meta property="og:title" content="Fisiomatch · Empleo en fisioterapia y talento para clínicas">
+<meta property="og:url" content="https://www.fisiomatch.com/">
+<meta property="og:title" content="FisioMatch · Empleo en fisioterapia y talento para clínicas">
 <meta property="og:description" content="Conectamos fisioterapeutas que buscan empleo y clínicas que necesitan talento en España. Te avisamos cuando existe una coincidencia real.">
-<meta property="og:image" content="https://fisiomatch.com/og-image.png">
+<meta property="og:image" content="https://www.fisiomatch.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="es_ES">
-<meta property="og:site_name" content="Fisiomatch">
+<meta property="og:site_name" content="FisioMatch">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Fisiomatch · Empleo en fisioterapia y talento para clínicas">
+<meta name="twitter:title" content="FisioMatch · Empleo en fisioterapia y talento para clínicas">
 <meta name="twitter:description" content="Conectamos fisioterapeutas que buscan empleo y clínicas que necesitan talento en España.">
-<meta name="twitter:image" content="https://fisiomatch.com/og-image.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<meta name="twitter:image" content="https://www.fisiomatch.com/og-image.png">
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/site.js" defer></script>
 <script type="application/ld+json">
 {
@@ -33,33 +31,33 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://fisiomatch.com/#organization",
-      "name": "Fisiomatch",
-      "url": "https://fisiomatch.com/",
-      "logo": "https://fisiomatch.com/fisiomatch-logo.png",
-      "description": "Fisiomatch conecta fisioterapeutas que buscan empleo y clínicas que necesitan talento en España cuando existe una coincidencia real de perfil, zona y condiciones."
+      "@id": "https://www.fisiomatch.com/#organization",
+      "name": "FisioMatch",
+      "url": "https://www.fisiomatch.com/",
+      "logo": "https://www.fisiomatch.com/fisiomatch-logo.png",
+      "description": "FisioMatch conecta fisioterapeutas que buscan empleo y clínicas que necesitan talento en España cuando existe una coincidencia real de perfil, zona y condiciones."
     },
     {
       "@type": "WebSite",
-      "@id": "https://fisiomatch.com/#website",
-      "url": "https://fisiomatch.com/",
-      "name": "Fisiomatch",
+      "@id": "https://www.fisiomatch.com/#website",
+      "url": "https://www.fisiomatch.com/",
+      "name": "FisioMatch",
       "inLanguage": "es",
       "publisher": {
-        "@id": "https://fisiomatch.com/#organization"
+        "@id": "https://www.fisiomatch.com/#organization"
       }
     },
     {
       "@type": "WebPage",
-      "@id": "https://fisiomatch.com/#webpage",
-      "url": "https://fisiomatch.com/",
-      "name": "Fisiomatch · Empleo en fisioterapia y talento para clínicas",
+      "@id": "https://www.fisiomatch.com/#webpage",
+      "url": "https://www.fisiomatch.com/",
+      "name": "FisioMatch · Empleo en fisioterapia y talento para clínicas",
       "description": "Conectamos fisioterapeutas que buscan empleo y clínicas que necesitan talento en España. Te avisamos cuando existe una coincidencia real.",
       "isPartOf": {
-        "@id": "https://fisiomatch.com/#website"
+        "@id": "https://www.fisiomatch.com/#website"
       },
       "about": {
-        "@id": "https://fisiomatch.com/#organization"
+        "@id": "https://www.fisiomatch.com/#organization"
       },
       "inLanguage": "es"
     }
@@ -67,12 +65,14 @@
 }
 </script>
 <style>
+  @font-face{font-family:'Inter';font-style:normal;font-weight:400 800;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2')}
   :root{
-    --teal:#0E7C7B; --teal-light:#2A9D8F; --coral:#E76F51; --coral-dark:#C44536;
+    --teal:#0E7C7B; --teal-light:#2A9D8F; --coral:#E76F51; --coral-dark:#C44536; --coral-ink:#A93A2D; --teal-ink:#0B6665;
     --cream:#FDFCF7; --ink:#264653; --slate:#5C6B73;
     --line:rgba(38,70,83,0.10);
     --shadow:0 2px 14px rgba(38,70,83,0.07);
     --shadow-lg:0 14px 44px rgba(38,70,83,0.16);
+    --ease-out:cubic-bezier(0.23,1,0.32,1);
     --r-sm:10px; --r-md:14px; --r-lg:20px;
   }
   *{margin:0;padding:0;box-sizing:border-box}
@@ -80,21 +80,27 @@
   body{font-family:'Inter',-apple-system,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
   a{text-decoration:none;color:inherit}
+  ::selection{background:var(--teal);color:#fff}
+  :focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
+  .final :focus-visible,.partners :focus-visible,footer :focus-visible{outline-color:#fff}
+  .skip{position:absolute;left:16px;top:-60px;z-index:200;background:var(--ink);color:#fff;padding:12px 18px;border-radius:var(--r-sm);font-weight:600}
+  .skip:focus{top:12px}
+  .arr{width:1.05em;height:1.05em;flex:0 0 auto;vertical-align:-.16em;transition:transform .2s var(--ease-out)}
   section[id]{scroll-margin-top:68px}
   .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
   /* HEADER */
-  header{position:sticky;top:0;z-index:100;background:rgba(253,252,247,0.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  header{position:sticky;top:0;z-index:100;background:rgba(253,252,247,0.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
   .nav{display:flex;align-items:center;height:68px;gap:28px}
   .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;letter-spacing:0;flex:0 0 auto}
   .brand svg{display:block}
   .nav-links{display:flex;align-items:center;gap:26px;margin-left:auto}
   .nav-links a{font-size:13.5px;font-weight:600;color:var(--slate);transition:color .15s}
   .nav-links a:hover{color:var(--teal)}
-  .nav-cta{background:var(--ink);color:var(--cream);padding:9px 18px;border-radius:var(--r-sm);font-size:14px;font-weight:600;transition:transform .15s,background .15s}
-  .nav-cta:hover{background:#1a323d;transform:translateY(-1px)}
+  .nav-cta{background:var(--ink);color:var(--cream);padding:11px 18px;border-radius:var(--r-sm);font-size:14px;font-weight:600}
+  .nav-cta:hover{background:#1a323d}
   .mobile-menu{display:none;position:relative}
-  .mobile-menu summary{width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer;list-style:none}
+  .mobile-menu summary{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer;list-style:none}
   .mobile-menu summary::-webkit-details-marker{display:none}
   .menu-icon,.menu-icon::before,.menu-icon::after{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;content:"";position:relative}
   .menu-icon::before{position:absolute;top:-6px}
@@ -106,25 +112,37 @@
   /* HERO */
   .hero{padding:60px 0 50px}
   .hero-grid{display:grid;grid-template-columns:1.02fr 0.98fr;gap:44px;align-items:center}
-  .badge{display:inline-flex;align-items:center;gap:7px;background:rgba(14,124,123,0.09);color:var(--teal);font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px;margin-bottom:22px}
-  .badge .dot{width:7px;height:7px;border-radius:50%;background:var(--teal-light);animation:pulse 2.2s infinite}
-  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
-  h1{font-size:clamp(32px,4.6vw,52px);font-weight:700;line-height:1.08;letter-spacing:0;margin-bottom:20px}
+  .badge{display:inline-flex;align-items:center;gap:7px;background:rgba(14,124,123,0.09);color:var(--teal-ink);font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px;margin-bottom:22px}
+  .badge .dot{width:7px;height:7px;border-radius:50%;background:var(--teal-light)}
+  h1{font-size:clamp(32px,4.6vw,52px);font-weight:700;line-height:1.08;letter-spacing:-.02em;margin-bottom:20px;text-wrap:balance}
   h1 .accent{color:var(--teal)}
   .hero p.lead{font-size:18px;color:var(--slate);max-width:480px;margin-bottom:30px}
   .hero-ctas{display:flex;gap:13px;flex-wrap:wrap;align-items:center}
-  .btn-primary{background:var(--coral);color:#fff;padding:15px 28px;border-radius:var(--r-sm);font-size:15px;font-weight:600;border:none;cursor:pointer;box-shadow:0 4px 14px rgba(231,111,81,0.28);transition:transform .15s,box-shadow .15s}
-  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(231,111,81,0.36)}
-  .btn-ghost{color:var(--ink);font-weight:600;font-size:15px;padding:15px 8px;border-bottom:2px solid transparent;transition:border-color .15s}
-  .btn-ghost:hover{border-color:var(--teal)}
+  .btn-primary,.aud-btn,.nav-cta,.partners-btn{transition:transform .16s var(--ease-out),background-color .2s ease,box-shadow .2s ease}
+  .btn-primary:active,.aud-btn:active,.nav-cta:active,.partners-btn:active{transform:scale(.97)}
+  .btn-primary{display:inline-flex;align-items:center;gap:9px;background:var(--coral-dark);color:#fff;padding:16px 28px;border-radius:var(--r-sm);font-size:16px;font-weight:600;box-shadow:0 6px 18px rgba(38,70,83,0.18)}
+  .btn-ghost{color:var(--ink);font-weight:600;font-size:15px;padding:15px 8px;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:6px;text-decoration-thickness:2px;transition:text-decoration-color .15s ease}
+  .cta-note{font-size:14px;color:var(--slate);margin-top:16px}
+  @media(hover:hover) and (pointer:fine){
+    .btn-primary:hover{background:var(--coral-ink);box-shadow:0 10px 26px rgba(38,70,83,0.24)}
+    .btn-ghost:hover{text-decoration-color:var(--teal)}
+    a:hover>.arr{transform:translateX(4px)}
+  }
 
   /* HERO VISUAL */
   .stage{position:relative;height:460px;overflow:hidden;border-radius:var(--r-lg)}
-  .lane{position:absolute;display:flex;gap:14px;width:max-content}
+  .scene{position:absolute;inset:0}
+  .lane{position:absolute;display:flex;gap:14px;padding-right:14px;width:max-content}
   .lane-top{top:24px;animation:slideL 34s linear infinite}
   .lane-bottom{bottom:24px;animation:slideR 34s linear infinite}
+  .stage.paused .lane,.stage.offscreen .lane{animation-play-state:paused}
   @keyframes slideL{from{transform:translateX(0)}to{transform:translateX(-50%)}}
   @keyframes slideR{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+  .stage-toggle{position:absolute;right:4px;bottom:0;z-index:20;width:44px;height:44px;border:0;background:none;color:var(--slate);cursor:pointer;display:grid;place-items:center}
+  .stage-toggle[hidden]{display:none}
+  .stage-toggle span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#fff;border:1px solid var(--line)}
+  .stage-toggle .i-play,.stage.paused .stage-toggle .i-pause{display:none}
+  .stage.paused .stage-toggle .i-play{display:block}
   .lane-label{position:absolute;z-index:9;font-size:11px;font-weight:600;letter-spacing:0;text-transform:uppercase;color:var(--slate);background:var(--cream);padding:2px 8px;border-radius:6px}
   .ll-top{top:2px;left:4px}
   .ll-bottom{bottom:2px;left:4px}
@@ -137,8 +155,10 @@
   .scrim{position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at center,rgba(253,252,247,0.92) 0%,rgba(253,252,247,0.55) 55%,rgba(253,252,247,0) 100%);z-index:9}
   .pair{position:relative;z-index:11;display:flex;align-items:center}
   .big{width:190px;background:#fff;border-radius:var(--r-lg);padding:0 0 16px;box-shadow:var(--shadow-lg);overflow:hidden}
-  .big.fisio{transform:rotate(-3.5deg);z-index:12}
-  .big.centro{transform:rotate(3.5deg);margin-left:16px;z-index:11}
+  .big.fisio{transform:rotate(-3.5deg);z-index:12;animation:joinL .75s .15s var(--ease-out) backwards}
+  .big.centro{transform:rotate(3.5deg);margin-left:16px;z-index:11;animation:joinR .75s .15s var(--ease-out) backwards}
+  @keyframes joinL{from{translate:-38px 0;opacity:0}}
+  @keyframes joinR{from{translate:38px 0;opacity:0}}
   .big .photo{width:100%;height:130px;background-size:cover;background-position:center top;background-color:#e8e8e3}
   .big .body{padding:13px 15px 0}
   .big .card-name{font-size:15px;font-weight:600;letter-spacing:0;margin-bottom:2px}
@@ -146,16 +166,17 @@
   .big .row{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink);margin-bottom:4px}
   .big .row svg{flex:0 0 auto;opacity:.55}
   .big .tag{display:inline-block;margin-top:8px;font-size:11px;font-weight:600;padding:3px 10px;border-radius:7px}
-  .burst{z-index:13;flex:0 0 auto;width:50px;height:50px;border-radius:50%;background:var(--cream);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(38,70,83,0.20);margin:0 -8px;animation:popin .5s .3s both}
-  @keyframes popin{0%{transform:scale(0)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
+  .burst{z-index:13;flex:0 0 auto;width:50px;height:50px;border-radius:50%;background:var(--cream);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(38,70,83,0.20);margin:0 -8px;animation:popin .4s .7s var(--ease-out) backwards}
+  @keyframes popin{from{transform:scale(.6);opacity:0}}
   .burst .inner{width:40px;height:40px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center}
-  .chip{position:absolute;top:38px;left:50%;transform:translateX(-50%);z-index:14;background:var(--ink);color:var(--cream);font-size:12px;font-weight:600;padding:6px 15px;border-radius:999px;white-space:nowrap;animation:floatchip .55s .45s both;box-shadow:var(--shadow)}
-  @keyframes floatchip{0%{opacity:0;transform:translateX(-50%) translateY(8px)}100%{opacity:1;transform:translateX(-50%) translateY(0)}}
+  .chip{position:absolute;top:38px;left:50%;transform:translateX(-50%);z-index:14;background:var(--ink);color:var(--cream);font-size:12px;font-weight:600;padding:6px 15px;border-radius:999px;white-space:nowrap;animation:floatchip .4s .85s var(--ease-out) backwards;box-shadow:var(--shadow)}
+  @keyframes floatchip{from{opacity:0;transform:translateX(-50%) translateY(8px)}}
 
   /* SECCIONES */
   section.block{padding:74px 0}
-  .eyebrow{text-align:center;font-size:13px;font-weight:600;letter-spacing:0;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
-  h2{text-align:center;font-size:clamp(26px,3.4vw,36px);font-weight:700;letter-spacing:0;line-height:1.2;margin-bottom:14px}
+  h2{text-align:center;font-size:clamp(26px,3.4vw,36px);font-weight:700;letter-spacing:-.015em;line-height:1.2;margin-bottom:14px;text-wrap:balance}
+  h3{text-wrap:balance}
+  p,li{text-wrap:pretty}
   .section-sub{text-align:center;font-size:17px;color:var(--slate);max-width:680px;margin:0 auto 46px}
   .section-action{text-align:center;margin-top:30px}
 
@@ -169,7 +190,7 @@
   .principle:nth-child(2){border-color:var(--coral)}
   .principle h3{font-size:17px;line-height:1.35;letter-spacing:0;margin-bottom:8px}
   .principle p{font-size:14.5px;color:var(--slate)}
-  .origin-solution{display:inline-flex;align-items:center;gap:10px;margin-top:14px;background:rgba(14,124,123,0.07);border:1px solid rgba(14,124,123,0.18);padding:14px 22px;border-radius:var(--r-md);font-size:16px;font-weight:600;color:var(--ink)}
+  .origin-solution{display:inline-flex;align-items:center;gap:10px;margin-top:38px;background:rgba(14,124,123,0.07);border:1px solid rgba(14,124,123,0.18);padding:14px 22px;border-radius:var(--r-md);font-size:16px;font-weight:600;color:var(--ink)}
 
   /* CLAIM EXPERIENCIA */
   .claim{background:var(--teal);color:var(--cream);text-align:center;padding:54px 0}
@@ -178,62 +199,74 @@
 
   /* PASOS */
   .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .step{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:30px 26px;transition:transform .2s,box-shadow .2s}
-  .step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
-  .step .ic{width:52px;height:52px;border-radius:14px;background:rgba(14,124,123,0.09);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
-  .step .n{font-size:13px;font-weight:700;color:var(--coral);margin-bottom:6px}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:30px 26px}
+  .step .ic{width:52px;height:52px;border-radius:14px;background:rgba(14,124,123,0.09);display:flex;align-items:center;justify-content:center;margin-bottom:18px;color:var(--teal);transition:background-color .2s ease,color .2s ease}
+  @media(hover:hover) and (pointer:fine){.step:hover .ic{background:var(--teal);color:#fff}}
+  .step .n{font-size:13px;font-weight:700;color:var(--coral-ink);margin-bottom:6px}
   .step h3{font-size:18px;font-weight:600;letter-spacing:0;line-height:1.35;margin-bottom:8px}
   .step p{font-size:15px;color:var(--slate)}
-  .steps-note{text-align:center;margin-top:26px;font-size:15px;color:var(--slate)}
+  .steps-note{text-align:center;max-width:680px;margin:26px auto 0;font-size:15px;color:var(--slate)}
   .steps-note b{color:var(--teal);font-weight:600}
 
   /* DOS PÚBLICOS */
   .audience{background:#fff;border-top:1px solid var(--line)}
   .aud-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-  .aud-card{border-radius:var(--r-lg);padding:36px 32px}
+  .aud-card{position:relative;isolation:isolate;overflow:hidden;border-radius:var(--r-lg);padding:36px 32px;display:flex;flex-direction:column;align-items:flex-start}
+  .aud-card::before{content:"";position:absolute;z-index:-1;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;opacity:0;transform:translate(var(--mx,50%),var(--my,50%));transition:opacity .3s ease;pointer-events:none}
+  .aud-card.fisio::before{background:radial-gradient(closest-side,rgba(14,124,123,.20),transparent)}
+  .aud-card.centro::before{background:radial-gradient(closest-side,rgba(231,111,81,.22),transparent)}
+  .aud-card.lit::before{opacity:1}
   .aud-card.fisio{background:rgba(14,124,123,0.06);border:1px solid rgba(14,124,123,0.18)}
   .aud-card.centro{background:rgba(231,111,81,0.06);border:1px solid rgba(231,111,81,0.20)}
   .aud-card .tagtop{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;padding:6px 13px;border-radius:999px;margin-bottom:16px}
   .aud-card.fisio .tagtop{background:var(--teal);color:#fff}
-  .aud-card.centro .tagtop{background:var(--coral);color:#fff}
+  .aud-card.centro .tagtop{background:var(--coral-dark);color:#fff}
   .aud-card h3{font-size:22px;font-weight:700;letter-spacing:0;line-height:1.3;margin-bottom:12px}
   .aud-card p{color:var(--slate);font-size:15px;margin-bottom:18px}
-  .aud-card ul{list-style:none;margin-bottom:24px}
+  .aud-card ul{list-style:none;margin-bottom:26px}
   .aud-card li{display:flex;align-items:flex-start;gap:10px;font-size:14.5px;color:var(--ink);margin-bottom:10px}
   .aud-card li svg{flex:0 0 auto;margin-top:3px}
-  .aud-btn{display:inline-block;padding:13px 24px;border-radius:var(--r-sm);font-size:15px;font-weight:600;cursor:pointer;transition:transform .15s}
-  .aud-btn:hover{transform:translateY(-2px)}
-  .aud-card.fisio .aud-btn{background:var(--teal);color:#fff}
-  .aud-card.centro .aud-btn{background:var(--coral);color:#fff}
+  .aud-btn{display:inline-flex;align-items:center;gap:9px;margin-top:auto;padding:15px 24px;border-radius:var(--r-sm);font-size:16px;font-weight:600;color:#fff}
+  .aud-card.fisio .aud-btn{background:var(--teal)}
+  .aud-card.centro .aud-btn{background:var(--coral-dark)}
+  @media(hover:hover) and (pointer:fine){.aud-card.fisio .aud-btn:hover{background:var(--teal-ink)}.aud-card.centro .aud-btn:hover{background:var(--coral-ink)}}
 
   /* CTA FINAL */
-  .final{background:var(--ink);color:var(--cream);text-align:center;padding:80px 0}
-  .final h2{color:var(--cream)}
-  .final p{color:rgba(253,252,247,0.7);font-size:17px;max-width:560px;margin:0 auto 32px}
-  .final .btn-primary{font-size:16px;padding:16px 36px}
+  .final{background:var(--ink);color:var(--cream);text-align:center;padding:84px 0 92px;overflow:hidden}
+  .final h2{color:var(--cream);font-size:clamp(30px,4.6vw,50px)}
+  .bigmark{display:block;width:clamp(116px,13vw,164px);height:auto;margin:0 auto 30px;overflow:visible}
+  .final p{color:rgba(253,252,247,0.8);font-size:17px;max-width:560px;margin:0 auto 32px}
+  .final .btn-primary{font-size:17px;padding:18px 36px}
 
-  .partners{background:#e8f5f2;padding:38px 0}
-  .partners .wrap{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}
-  .partners h2{text-align:left;font-size:24px;margin:0 0 6px}
-  .partners p{color:#455f66}
-  .partners a{background:#096e6d;color:white;text-align:center;padding:13px 20px;font-size:15px;font-weight:600;border-radius:var(--r-sm)}
-  .partners a:hover{background:var(--ink)}
+  .partners{background:var(--teal);color:#fff;padding:72px 0;overflow:hidden}
+  .partners .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  .partners h2{text-align:left;font-size:clamp(30px,4.2vw,46px);line-height:1.1;margin-bottom:16px}
+  .partners p{font-size:18px;max-width:46ch;margin-bottom:28px}
+  .partners-btn{display:inline-flex;align-items:center;gap:9px;background:#fff;color:var(--teal-ink);padding:16px 26px;font-size:16px;font-weight:600;border-radius:var(--r-sm)}
+  .partner-card{display:block;justify-self:end;width:100%;max-width:392px;background:#fff;color:var(--ink);border-radius:var(--r-lg);padding:24px;box-shadow:0 22px 50px rgba(6,48,48,.34);transform:rotate(2.5deg)}
+  .partner-card img{display:block;width:100%;height:auto;border-radius:var(--r-sm);margin-bottom:16px}
+  .partner-card strong{display:block;font-size:20px;line-height:1.3}
+  .partner-card span{font-size:15px;color:var(--slate)}
+  @media(hover:hover) and (pointer:fine){.partners-btn:hover{background:var(--cream);box-shadow:0 10px 26px rgba(6,48,48,.3)}}
   @media(min-width:881px) and (max-width:1020px){.nav,.nav-links{gap:14px}.nav-links a{font-size:13px}}
 
   /* FOOTER */
   footer{background:var(--ink);color:rgba(253,252,247,0.6);padding:30px 0;border-top:1px solid rgba(253,252,247,0.12);font-size:13px}
   .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-  .foot .note{max-width:620px;line-height:1.5;font-size:12px;opacity:.75}
+  .foot .note{max-width:640px;line-height:1.55;font-size:13px;color:rgba(253,252,247,.8)}
   .foot a{color:var(--cream);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 
-  .rv{opacity:0;transform:translateY(16px);animation:rvin .7s ease forwards}
-  @keyframes rvin{to{opacity:1;transform:none}}
-  .d1{animation-delay:.05s}.d2{animation-delay:.15s}.d3{animation-delay:.25s}.d4{animation-delay:.35s}
+  .rv{animation:rvin .55s var(--ease-out) backwards}
+  @keyframes rvin{from{opacity:0;transform:translateY(14px)}}
+  .d2{animation-delay:.05s}.d3{animation-delay:.1s}.d4{animation-delay:.15s}
 
   @media(max-width:880px){
     .hero-grid{grid-template-columns:1fr;gap:26px}
     .stage{height:430px;max-width:440px;margin:0 auto;width:100%}
-    .aud-grid,.steps,.principles{grid-template-columns:1fr}
+    .aud-grid,.steps,.principles,.partners .wrap{grid-template-columns:1fr}
+    .partners{padding:56px 0}
+    .partners .wrap{gap:38px}
+    .partner-card{justify-self:center}
     .steps{gap:16px}
     .principles{gap:20px}
     .nav{gap:10px}
@@ -245,8 +278,8 @@
     .wrap{padding-left:18px;padding-right:18px}
     .brand{font-size:18px;gap:8px}
     .brand svg{width:28px;height:28px}
-    .nav-cta{padding:8px 12px;font-size:13px}
-    .big{width:150px}.mini{width:120px}
+    .nav-cta{padding:12px 13px;font-size:13px}
+    .big{width:min(150px,calc((100vw - 90px)/2))}.mini{width:120px}
     .big .photo{height:104px}
     .big.centro{margin-left:8px}
     .burst{width:42px;height:42px;margin:0 -6px}
@@ -256,13 +289,22 @@
     .big .card-name{font-size:14px}
     .big .role{font-size:11.5px}
     .aud-card{padding:30px 24px}
+    .btn-primary,.final .btn-primary,.aud-btn,.partners-btn{padding-left:20px;padding-right:20px;font-size:16px}
+    .chip{max-width:calc(100% - 16px)}
   }
-  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv,.lane-top,.lane-bottom,.badge .dot,.burst,.chip{animation:none!important}.rv{opacity:1;transform:none}}
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .lane{animation:none}
+    .rv,.big.fisio,.big.centro,.burst,.chip{animation-name:fadein;animation-delay:0s}
+    .arr,a:hover>.arr,.btn-primary:active,.aud-btn:active,.nav-cta:active,.partners-btn:active{transform:none}
+  }
+  @keyframes fadein{from{opacity:0}}
 </style>
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <g id="fmsym">
     <path d="M50 8a42 42 0 0 0 0 84z" fill="#0E7C7B"/>
     <path d="M50 8a42 42 0 0 1 0 84z" fill="#E76F51"/>
@@ -271,21 +313,22 @@
   </g>
 </defs></svg>
 
+<a class="skip" href="#contenido">Saltar al contenido</a>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#inicio" aria-label="Fisiomatch, volver al inicio"><svg viewBox="0 0 100 100" width="32" height="32" aria-hidden="true"><use href="#fmsym"/></svg>Fisiomatch</a>
+    <a class="brand" href="#inicio" aria-label="FisioMatch, volver al inicio"><svg viewBox="0 0 100 100" width="32" height="32" aria-hidden="true"><use href="#fmsym"/></svg>FisioMatch</a>
     <nav class="nav-links" aria-label="Navegación principal">
       <a href="#como-funciona">Cómo funciona</a>
-      <a href="#que-es-fisiomatch">Qué es Fisiomatch</a>
+      <a href="#que-es-fisiomatch">Qué es FisioMatch</a>
       <a href="#a-quien-ayudamos">A quién ayudamos</a>
       <a href="/colaboraciones/">Colaboraciones</a>
     </nav>
-    <a class="nav-cta" href="#a-quien-ayudamos">Empezar</a>
+    <a class="nav-cta" href="https://tally.so/r/Npdl2W">Empezar</a>
     <details class="mobile-menu">
       <summary aria-label="Abrir menú" title="Menú"><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Menú</span></summary>
       <nav class="mobile-panel" aria-label="Navegación móvil">
         <a href="#como-funciona">Cómo funciona</a>
-        <a href="#que-es-fisiomatch">Qué es Fisiomatch</a>
+        <a href="#que-es-fisiomatch">Qué es FisioMatch</a>
         <a href="#a-quien-ayudamos">A quién ayudamos</a>
         <a href="/colaboraciones/">Colaboraciones</a>
       </nav>
@@ -293,48 +336,49 @@
   </div>
 </header>
 
+<main id="contenido">
 <!-- HERO -->
 <section class="hero" id="inicio">
   <div class="wrap hero-grid">
     <div>
-      <div class="badge rv d1"><span class="dot"></span>Fisioterapeutas y centros en España</div>
+      <div class="badge rv d1"><span class="dot" aria-hidden="true"></span>Fisioterapeutas y centros en España</div>
       <h1 class="rv d2">Empleo en fisioterapia y <span class="accent">talento para tu clínica</span></h1>
       <p class="lead rv d3">Conectamos a fisioterapeutas que buscan un lugar donde trabajar y crecer con centros que necesitan profesionales que encajen con el puesto, el equipo y sus condiciones. Tú nos cuentas qué buscas y te avisamos cuando existe una coincidencia real.</p>
       <div class="hero-ctas rv d4">
-        <a class="btn-primary" href="#a-quien-ayudamos">Quiero empezar</a>
-        <a class="btn-ghost" href="#como-funciona">Ver cómo funciona →</a>
+        <a class="btn-primary" href="https://tally.so/r/Npdl2W">Completar el formulario <svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="btn-ghost" href="#como-funciona">Ver cómo funciona</a>
       </div>
+      <p class="cta-note rv d4">Sin crear una cuenta. Gratis para fisioterapeutas.</p>
     </div>
 
-    <div class="stage rv d3" aria-label="Tarjetas de fisioterapeutas y centros; una fisio y un centro han hecho match">
+    <div class="stage">
+      <div class="scene" role="img" aria-label="Ejemplo ilustrativo: un fisioterapeuta deportivo y una clínica deportiva de Madrid Centro han hecho match">
       <span class="lane-label ll-top">Fisioterapeutas</span>
       <span class="lane-label ll-bottom">Centros y clínicas</span>
 
       <!-- CARRUSEL FISIOS (fondo) -->
       <div class="lane lane-top">
-        <!-- PLACEHOLDER FOTO: GRUPO A retrato fisio -->
-	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_fisio1.jpg)" role="img" aria-label="Retrato ilustrativo de fisioterapeuta"></div><p class="card-name">Sara R.</p><span>Neurológica · Madrid</span></div>
-	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_fisio2.jpg)" role="img" aria-label="Retrato ilustrativo de fisioterapeuta"></div><p class="card-name">Javier M.</p><span>Suelo pélvico · Sur</span></div>
-	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_fisio3.jpg)" role="img" aria-label="Retrato ilustrativo de fisioterapeuta"></div><p class="card-name">Ana V.</p><span>Geriátrica · Norte</span></div>
-	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_fisio4.jpg)" role="img" aria-label="Retrato ilustrativo de fisioterapeuta"></div><p class="card-name">Diego P.</p><span>Deportiva · Centro</span></div>
+	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_fisio1-300.jpg)"></div><p class="card-name">Sara R.</p><span>Neurológica · Madrid</span></div>
+	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_fisio2-300.jpg)"></div><p class="card-name">Javier M.</p><span>Suelo pélvico · Sur</span></div>
+	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_fisio3-300.jpg)"></div><p class="card-name">Ana V.</p><span>Geriátrica · Norte</span></div>
+	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_fisio4-300.jpg)"></div><p class="card-name">Diego P.</p><span>Deportiva · Centro</span></div>
         <!-- duplicado para loop continuo -->
-	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_fisio1.jpg)" role="img" aria-label="Retrato ilustrativo de fisioterapeuta"></div><p class="card-name">Sara R.</p><span>Neurológica · Madrid</span></div>
-	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_fisio2.jpg)" role="img" aria-label="Retrato ilustrativo de fisioterapeuta"></div><p class="card-name">Javier M.</p><span>Suelo pélvico · Sur</span></div>
-	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_fisio3.jpg)" role="img" aria-label="Retrato ilustrativo de fisioterapeuta"></div><p class="card-name">Ana V.</p><span>Geriátrica · Norte</span></div>
-	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_fisio4.jpg)" role="img" aria-label="Retrato ilustrativo de fisioterapeuta"></div><p class="card-name">Diego P.</p><span>Deportiva · Centro</span></div>
+	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_fisio1-300.jpg)"></div><p class="card-name">Sara R.</p><span>Neurológica · Madrid</span></div>
+	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_fisio2-300.jpg)"></div><p class="card-name">Javier M.</p><span>Suelo pélvico · Sur</span></div>
+	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_fisio3-300.jpg)"></div><p class="card-name">Ana V.</p><span>Geriátrica · Norte</span></div>
+	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_fisio4-300.jpg)"></div><p class="card-name">Diego P.</p><span>Deportiva · Centro</span></div>
       </div>
 
       <!-- CARRUSEL CENTROS (fondo) -->
       <div class="lane lane-bottom">
-        <!-- PLACEHOLDER FOTO: GRUPO B espacios de centro -->
-	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_centro1.jpg)" role="img" aria-label="Interior ilustrativo de centro de fisioterapia"></div><p class="card-name">NeuroReha</p><span>Centro · Madrid Sur</span></div>
-	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_centro2.jpg)" role="img" aria-label="Interior ilustrativo de centro de fisioterapia"></div><p class="card-name">SP Plus</p><span>Clínica · Sur</span></div>
-	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_centro3.jpg)" role="img" aria-label="Interior ilustrativo de centro de fisioterapia"></div><p class="card-name">C. Geriátrico</p><span>Residencia · Norte</span></div>
-	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_centro4.jpg)" role="img" aria-label="Interior ilustrativo de centro de fisioterapia"></div><p class="card-name">FisioNorte</p><span>Clínica · Norte</span></div>
-	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_centro1.jpg)" role="img" aria-label="Interior ilustrativo de centro de fisioterapia"></div><p class="card-name">NeuroReha</p><span>Centro · Madrid Sur</span></div>
-	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_centro2.jpg)" role="img" aria-label="Interior ilustrativo de centro de fisioterapia"></div><p class="card-name">SP Plus</p><span>Clínica · Sur</span></div>
-	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_centro3.jpg)" role="img" aria-label="Interior ilustrativo de centro de fisioterapia"></div><p class="card-name">C. Geriátrico</p><span>Residencia · Norte</span></div>
-	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_centro4.jpg)" role="img" aria-label="Interior ilustrativo de centro de fisioterapia"></div><p class="card-name">FisioNorte</p><span>Clínica · Norte</span></div>
+	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_centro1-300.jpg)"></div><p class="card-name">NeuroReha</p><span>Centro · Madrid Sur</span></div>
+	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_centro2-300.jpg)"></div><p class="card-name">SP Plus</p><span>Clínica · Sur</span></div>
+	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_centro3-300.jpg)"></div><p class="card-name">C. Geriátrico</p><span>Residencia · Norte</span></div>
+	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_centro4-300.jpg)"></div><p class="card-name">FisioNorte</p><span>Clínica · Norte</span></div>
+	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_centro1-300.jpg)"></div><p class="card-name">NeuroReha</p><span>Centro · Madrid Sur</span></div>
+	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_centro2-300.jpg)"></div><p class="card-name">SP Plus</p><span>Clínica · Sur</span></div>
+	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_centro3-300.jpg)"></div><p class="card-name">C. Geriátrico</p><span>Residencia · Norte</span></div>
+	        <div class="mini"><div class="ph" style="background-image:url(img/carrusel_centro4-300.jpg)"></div><p class="card-name">FisioNorte</p><span>Clínica · Norte</span></div>
       </div>
 
       <!-- PAREJA PROTAGONISTA (primer plano) -->
@@ -343,30 +387,30 @@
         <div class="chip">✓ Coincidencia encontrada</div>
         <div class="pair">
           <div class="big fisio">
-            <!-- PLACEHOLDER FOTO: GRUPO C retrato fisio protagonista -->
-	            <div class="photo" style="background-image:url(img/fisio_match.jpg)" role="img" aria-label="Retrato ilustrativo de Carlos M., fisioterapeuta deportivo"></div>
+	            <div class="photo" style="background-image:url(img/fisio_match-400.jpg)"></div>
 	            <div class="body">
 	              <p class="card-name">Carlos M.</p>
               <div class="role">Fisioterapeuta deportivo</div>
               <div class="row"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#264653" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Madrid Centro</div>
               <div class="row"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#264653" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Terapia manual</div>
-              <span class="tag" style="background:rgba(14,124,123,.12);color:#0E7C7B">Busca empleo</span>
+              <span class="tag" style="background:rgba(14,124,123,.12);color:#0B6665">Busca empleo</span>
             </div>
           </div>
           <div class="burst"><div class="inner"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg></div></div>
           <div class="big centro">
-            <!-- PLACEHOLDER FOTO: GRUPO C espacio centro protagonista -->
-	            <div class="photo" style="background-image:url(img/centro_match.jpg)" role="img" aria-label="Interior ilustrativo de la clínica Deporvida"></div>
+	            <div class="photo" style="background-image:url(img/centro_match-400.jpg)"></div>
 	            <div class="body">
 	              <p class="card-name">Deporvida</p>
               <div class="role">Clínica deportiva</div>
               <div class="row"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#264653" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Madrid Centro</div>
               <div class="row"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#264653" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Terapia manual</div>
-              <span class="tag" style="background:rgba(231,111,81,.12);color:#C44536">Busca fisio</span>
+              <span class="tag" style="background:rgba(231,111,81,.12);color:#A93A2D">Busca fisio</span>
             </div>
           </div>
         </div>
       </div>
+      </div>
+      <button class="stage-toggle" type="button" aria-label="Pausar la animación" hidden><span><svg class="i-pause" width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="3" height="10" rx="1"/><rect x="7" y="1" width="3" height="10" rx="1"/></svg><svg class="i-play" width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M3 1.2v9.6L10.5 6z"/></svg></span></button>
     </div>
   </div>
 </section>
@@ -374,37 +418,35 @@
 <!-- CÓMO FUNCIONA -->
 <section class="block" id="como-funciona">
   <div class="wrap">
-    <div class="eyebrow">Cómo funciona</div>
-    <h2>¿Cómo funciona Fisiomatch? Tu match en 3 pasos</h2>
+    <h2>¿Cómo funciona FisioMatch? Tu match en 3 pasos</h2>
     <p class="section-sub"><strong>Sin crear una cuenta:</strong> completas un formulario con lo que buscas y nosotros hacemos el resto. No hay contraseñas ni un portal que tengas que revisar cada día.</p>
     <div class="steps">
       <div class="step">
-        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div>
+        <div class="ic"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div>
         <div class="n">PASO 1</div><h3>Cuéntanos qué necesitas, sin crear una cuenta</h3>
         <p>Nos cuentas tu perfil o el puesto que quieres cubrir, la especialidad, la zona, las condiciones y lo que esperas de la relación laboral.</p>
       </div>
       <div class="step">
-        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8"><path d="M16 3h5v5M21 3l-7 7M8 21H3v-5M3 21l7-7"/></svg></div>
+        <div class="ic"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 3h5v5M21 3l-7 7M8 21H3v-5M3 21l7-7"/></svg></div>
         <div class="n">PASO 2</div><h3>Cruzamos experiencia, condiciones y forma de trabajar</h3>
         <p>El currículum cuenta una parte. También importan las expectativas, el tipo de centro y el encaje con el equipo para que la relación funcione a largo plazo.</p>
       </div>
       <div class="step">
-        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="1.8"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9zM13.7 21a2 2 0 01-3.4 0"/></svg></div>
+        <div class="ic"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9zM13.7 21a2 2 0 01-3.4 0"/></svg></div>
         <div class="n">PASO 3</div><h3>Te avisamos cuando existe una coincidencia real</h3>
         <p>Solo contactamos contigo cuando aparece una oportunidad o un perfil que cumple lo que de verdad buscas.</p>
       </div>
     </div>
     <p class="steps-note"><b>Creado por fisioterapeutas.</b> FisioMatch compara automáticamente lo que ofrece cada centro con lo que busca cada profesional, desde la especialidad hasta la jornada.</p>
-    <div class="section-action"><a class="btn-primary" href="#a-quien-ayudamos">Quiero empezar</a></div>
+    <div class="section-action"><a class="btn-primary" href="https://tally.so/r/Npdl2W">Completar el formulario <svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></a></div>
   </div>
 </section>
 
 <!-- QUÉ ES FISIOMATCH -->
 <section class="origin block" id="que-es-fisiomatch">
   <div class="wrap origin-inner">
-    <div class="eyebrow">Qué es Fisiomatch</div>
     <h2>Una red profesional creada desde dentro de la fisioterapia</h2>
-    <p class="origin-lead">Llevamos años ayudándonos entre colegas a encontrar <span class="hl">el sitio correcto</span> y a la persona adecuada. Fisiomatch nace para ordenar y ampliar esa forma natural de conectar a fisioterapeutas y centros.</p>
+    <p class="origin-lead">Llevamos años ayudándonos entre colegas a encontrar <span class="hl">el sitio correcto</span> y a la persona adecuada. FisioMatch nace para ordenar y ampliar esa forma natural de conectar a fisioterapeutas y centros.</p>
     <div class="principles">
       <div class="principle">
         <h3>Una red que ya existía</h3>
@@ -416,10 +458,10 @@
       </div>
       <div class="principle">
         <h3>Entendemos las dos partes</h3>
-        <p>Conocemos lo que buscan los centros y lo que preocupa a los profesionales porque Fisiomatch está construido desde el propio sector.</p>
+        <p>Conocemos lo que buscan los centros y lo que preocupa a los profesionales porque FisioMatch está construido desde el propio sector.</p>
       </div>
     </div>
-    <div class="origin-solution"><svg viewBox="0 0 100 100" width="24" height="24" aria-hidden="true"><use href="#fmsym"/></svg>De esa experiencia nace Fisiomatch.</div>
+    <div class="origin-solution"><svg viewBox="0 0 100 100" width="24" height="24" aria-hidden="true"><use href="#fmsym"/></svg>De esa experiencia nace FisioMatch.</div>
   </div>
 </section>
 
@@ -433,7 +475,6 @@
 <!-- DOS PÚBLICOS -->
 <section class="audience block" id="a-quien-ayudamos">
   <div class="wrap">
-    <div class="eyebrow">A quién ayudamos</div>
     <h2>Conectamos talento y centros de fisioterapia</h2>
     <p class="section-sub">Al profesional le ayudamos a encontrar un lugar donde crecer; al centro, una persona que encaje con el puesto, el equipo y sus condiciones reales.</p>
     <div class="aud-grid">
@@ -446,7 +487,7 @@
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Sin crear cuentas ni recordar contraseñas</li>
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0E7C7B" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Solo te escribimos si hay coincidencia real</li>
         </ul>
-        <a class="aud-btn" href="https://tally.so/r/Npdl2W" aria-label="Completar el formulario como fisioterapeuta">Soy fisioterapeuta →</a>
+        <a class="aud-btn" href="https://tally.so/r/Npdl2W">Quiero encontrar trabajo <svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <div class="aud-card centro">
         <div class="tagtop"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h.01M9 13h.01M9 17h.01M15 9h.01M15 13h.01M15 17h.01"/></svg>Represento a un centro</div>
@@ -457,7 +498,7 @@
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E76F51" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Menos tiempo revisando CVs que no encajan</li>
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E76F51" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Criterios específicos de fisioterapia, como especialidades y técnicas</li>
         </ul>
-        <a class="aud-btn" href="https://tally.so/r/Npdl2W" aria-label="Completar el formulario como centro de fisioterapia">Represento a un centro →</a>
+        <a class="aud-btn" href="https://tally.so/r/Npdl2W">Quiero encontrar fisio <svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
     </div>
   </div>
@@ -466,9 +507,14 @@
 <!-- CTA FINAL -->
 <section class="final">
   <div class="wrap">
+    <svg class="bigmark" viewBox="0 0 100 100" aria-hidden="true">
+      <path class="half-l" d="M50 8a42 42 0 0 0 0 84z" fill="#2A9D8F"/>
+      <path class="half-r" d="M50 8a42 42 0 0 1 0 84z" fill="#E76F51"/>
+      <g class="tick"><circle cx="50" cy="50" r="22" fill="#FDFCF7"/><path d="M38 50l9 9 16-19" fill="none" stroke="#264653" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </svg>
     <h2>¿Listo para encontrar tu encaje?</h2>
     <p>Tanto si buscas empleo en fisioterapia como si necesitas incorporar talento a tu centro, cuéntanos qué necesitas. Nosotros buscaremos una coincidencia que tenga sentido para las dos partes.</p>
-    <a class="btn-primary" href="https://tally.so/r/Npdl2W">Empezar ahora</a>
+    <a class="btn-primary" href="https://tally.so/r/Npdl2W">Completar el formulario <svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></a>
   </div>
 </section>
 
@@ -476,16 +522,23 @@
   <div class="wrap">
     <div>
       <h2 id="partners-title">Recursos para fisioterapeutas y clínicas</h2>
-      <p>¿Estás pensando en abrir tu propia clínica o mejorar su gestión?</p>
+      <p>¿Estás pensando en abrir tu propia clínica o mejorar su gestión? Conoce a las entidades que colaboran con FisioMatch.</p>
+      <a class="partners-btn" href="/colaboraciones/">Ver recursos y colaboraciones <svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
-    <a href="/colaboraciones/">Ver recursos y colaboraciones <span aria-hidden="true">→</span></a>
+    <a class="partner-card" href="/colaboraciones/#fisiogestiona">
+      <img src="/img/fisiogestiona.jpg" alt="" width="344" height="146" loading="lazy">
+      <strong>Fisiogestiona</strong>
+      <span>Gestión de clínicas</span>
+    </a>
   </div>
 </section>
 
+</main>
+
 <footer>
   <div class="wrap foot">
-    <div class="brand" style="color:var(--cream)"><svg viewBox="0 0 100 100" width="24" height="24"><use href="#fmsym"/></svg>Fisiomatch</div>
-	    <div class="note">© 2026 Fisiomatch · <a href="/privacidad/">Política de privacidad</a> · Las personas y centros que aparecen en las tarjetas son ejemplos ilustrativos creados con imágenes generadas por inteligencia artificial, y sirven para mostrar cómo funciona la plataforma. Tus datos no se comparten sin tu permiso.</div>
+    <div class="brand" style="color:var(--cream)"><svg viewBox="0 0 100 100" width="24" height="24"><use href="#fmsym"/></svg>FisioMatch</div>
+	    <div class="note">© 2026 FisioMatch · <a href="/privacidad/">Política de privacidad</a> · Las personas y centros que aparecen en las tarjetas son ejemplos ilustrativos creados con imágenes generadas por inteligencia artificial, y sirven para mostrar cómo funciona la plataforma. Tus datos no se comparten sin tu permiso.</div>
   </div>
 </footer>
 
